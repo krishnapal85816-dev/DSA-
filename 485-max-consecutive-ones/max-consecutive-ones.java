@@ -8,7 +8,7 @@ class Solution {
             max = Math.max(max,count);
         }
         else{
-            max = Math.max(max,count);
+           
             count=0;
         }
        }
