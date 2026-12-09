@@ -9,11 +9,18 @@ class Solution {
 
         int maxSum = sum;
 
-        for (int i = k; i < nums.length; i++) {
-            sum += nums[i] - nums[i - k];
+        int ft = 0;
+        int lst = k;
+
+        while (lst < nums.length) {
+            sum = sum - nums[ft] + nums[lst];
+
             maxSum = Math.max(maxSum, sum);
+
+            ft++;
+            lst++;
         }
 
-        return (double) maxSum / k;
+        return(double) maxSum / k;
     }
 }
