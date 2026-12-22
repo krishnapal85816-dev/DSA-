@@ -1,18 +1,20 @@
+
 class Solution {
     public int climbStairs(int n) {
+
         if (n <= 2) {
             return n;
         }
 
-        int prev2 = 1; // ways to reach step 1 (conceptually)
-        int prev1 = 2; // ways to reach step 2
+        int a = 1;
+        int b = 2;
 
         for (int i = 3; i <= n; i++) {
-            int current = prev1 + prev2;
-            prev2 = prev1;
-            prev1 = current;
+            int c = a + b;
+            a = b;
+            b = c;
         }
 
-        return prev1;
+        return b;
     }
 }
